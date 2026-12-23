@@ -1,0 +1,2069 @@
+{
+  "source_name": "c6be559fad67fd9ef0a9f1cb0414f11345635a2720382ae74c10b1dbe1077677_fin10.pdf",
+  "processed_at": "2026-12-21T12:17:25.493108+00:00",
+  "total_pages": 10,
+  "total_regions": 122,
+  "status_counts": {
+    "success": 121,
+    "empty": 1
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/pictures/0",
+          "type": "PICTURE",
+          "reading_order": 0,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 177.55,
+            "top": 80.16,
+            "right": 451.54,
+            "bottom": 216.56,
+            "coordinate_origin": "top_left"
+          },
+          "content": "HM Treasury",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/1",
+          "type": "SECTION_HEADER",
+          "reading_order": 1,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 154.39,
+            "top": 315.84,
+            "right": 1114.79,
+            "bottom": 565.18,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Annual Report and Accounts of HM Treasury Year to the 31 March 2025",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/1",
+          "type": "PICTURE",
+          "reading_order": 2,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 51.67,
+            "top": 687.46,
+            "right": 1223.3,
+            "bottom": 1646.66,
+            "coordinate_origin": "top_left"
+          },
+          "content": "PICTURE: A photograph of a large, classical-style government building with a light stone facade, multiple windows, and a central entrance. In the foreground, there is a bed of yellow daffodils and a black metal fence. Two black lampposts stand in front of the building. A few people are visible near the entrance. Text overlays include \"HC 1244\" in the bottom left and \"July 2025\" in the bottom right.",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/pictures/2",
+          "type": "PICTURE",
+          "reading_order": 3,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 163.3,
+            "top": 80.33,
+            "right": 451.49,
+            "bottom": 216.36,
+            "coordinate_origin": "top_left"
+          },
+          "content": "The image displays the official logo of HM Treasury. It features the Royal Coat of Arms of the United Kingdom, which includes a shield, a crown, and two supporters (a lion and a unicorn). Below the coat of arms, the text \"HM Treasury\" is written in a bold, sans-serif font. A vertical line is present to the left of the text.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/5",
+          "type": "SECTION_HEADER",
+          "reading_order": 4,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 151.07,
+            "top": 311.68,
+            "right": 1119.78,
+            "bottom": 566.01,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Annual Report and Accounts of HM Treasury Year to the 31 March 2025",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/6",
+          "type": "TEXT",
+          "reading_order": 5,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.87,
+            "top": 637.49,
+            "right": 825.1,
+            "bottom": 690.68,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Presented to the House of Commons pursuant to section 6(4) of the Government Resources and Accounts Act 2000.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/7",
+          "type": "TEXT",
+          "reading_order": 6,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 162.7,
+            "top": 710.63,
+            "right": 859.13,
+            "bottom": 739.72,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Ordered by the House of Commons to be printed on 21 July 2025",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/texts/10",
+          "type": "TEXT",
+          "reading_order": 7,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 162.7,
+            "top": 78.13,
+            "right": 1063.33,
+            "bottom": 155.42,
+            "coordinate_origin": "top_left"
+          },
+          "content": "This is part of a series of departmental publications which, along with the Main Estimates 2025-26 and the document Public Expenditure: Statistical Analyses 2025, present the government's outturn for 2024-25 and planned expenditure for 2025-26.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/11",
+          "type": "SECTION_HEADER",
+          "reading_order": 8,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 159.38,
+            "top": 957.48,
+            "right": 273.1,
+            "bottom": 1011.51,
+            "coordinate_origin": "top_left"
+          },
+          "content": "OGL",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/12",
+          "type": "TEXT",
+          "reading_order": 9,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.04,
+            "top": 1033.95,
+            "right": 1095.7,
+            "bottom": 1541.78,
+            "coordinate_origin": "top_left"
+          },
+          "content": "© Crown copyright 2025 This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit nationalarchives.gov.uk/doc/ open-government-licence/version/3. Where we have identified any third-party copyright information you will need to obtain permission from the copyright holders concerned. This publication is available at: www.gov.uk/official-documents. Any enquiries regarding this publication should be sent to us at public.enquiries@hmtreasury.gov.uk ISBN 978-1-5286-5532-3 E03222296 07/25 Printed on paper containing 40% recycled fibre content minimum Printed in the UK by HH Associates Ltd. on behalf of the Controller of His Majesty's",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/13",
+          "type": "TEXT",
+          "reading_order": 10,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 163.53,
+            "top": 1543.44,
+            "right": 348.63,
+            "bottom": 1568.38,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Stationary Office",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/texts/14",
+          "type": "SECTION_HEADER",
+          "reading_order": 11,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.87,
+            "top": 77.3,
+            "right": 366.06,
+            "bottom": 118.85,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Contents",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/tables/0",
+          "type": "DOCUMENT_INDEX",
+          "reading_order": 12,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 162.74,
+            "top": 152.49,
+            "right": 1112.64,
+            "bottom": 1488.45,
+            "coordinate_origin": "top_left"
+          },
+          "content": "",
+          "status": "empty",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/15",
+          "type": "TEXT",
+          "reading_order": 13,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 147.94,
+            "right": 615.92,
+            "bottom": 177.03,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Foreword by the Treasury Lords Minister",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/16",
+          "type": "TEXT",
+          "reading_order": 14,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 195.32,
+            "right": 434.13,
+            "bottom": 225.24,
+            "coordinate_origin": "top_left"
+          },
+          "content": "HM Treasury at a glance",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/17",
+          "type": "TEXT",
+          "reading_order": 15,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1091.55,
+            "top": 196.15,
+            "right": 1116.46,
+            "bottom": 224.41,
+            "coordinate_origin": "top_left"
+          },
+          "content": "6",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/18",
+          "type": "TEXT",
+          "reading_order": 16,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 159.38,
+            "top": 242.7,
+            "right": 605.96,
+            "bottom": 273.45,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Statement by the Permanent Secretary",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/19",
+          "type": "TEXT",
+          "reading_order": 17,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1089.89,
+            "top": 241.86,
+            "right": 1117.29,
+            "bottom": 272.62,
+            "coordinate_origin": "top_left"
+          },
+          "content": "7",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/20",
+          "type": "TEXT",
+          "reading_order": 18,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 290.9,
+            "right": 398.44,
+            "bottom": 320.82,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Performance Report",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/21",
+          "type": "TEXT",
+          "reading_order": 19,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1084.91,
+            "top": 288.41,
+            "right": 1118.12,
+            "bottom": 321.65,
+            "coordinate_origin": "top_left"
+          },
+          "content": "11",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/22",
+          "type": "TEXT",
+          "reading_order": 20,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 331.63,
+            "right": 271.44,
+            "bottom": 359.89,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Overview",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/23",
+          "type": "TEXT",
+          "reading_order": 21,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1080.76,
+            "top": 328.3,
+            "right": 1118.95,
+            "bottom": 363.21,
+            "coordinate_origin": "top_left"
+          },
+          "content": "12",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/24",
+          "type": "TEXT",
+          "reading_order": 22,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 367.37,
+            "right": 355.27,
+            "bottom": 397.29,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Financial Review",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/25",
+          "type": "TEXT",
+          "reading_order": 23,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1074.12,
+            "top": 364.04,
+            "right": 1119.78,
+            "bottom": 400.61,
+            "coordinate_origin": "top_left"
+          },
+          "content": "45",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/26",
+          "type": "TEXT",
+          "reading_order": 24,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 415.57,
+            "right": 413.38,
+            "bottom": 445.5,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Accountability Report",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/27",
+          "type": "TEXT",
+          "reading_order": 25,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1075.78,
+            "top": 412.25,
+            "right": 1118.12,
+            "bottom": 446.33,
+            "coordinate_origin": "top_left"
+          },
+          "content": "55",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/28",
+          "type": "TEXT",
+          "reading_order": 26,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.87,
+            "top": 456.3,
+            "right": 481.45,
+            "bottom": 485.39,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Corporate governance report",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/29",
+          "type": "TEXT",
+          "reading_order": 27,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1075.78,
+            "top": 453.81,
+            "right": 1118.12,
+            "bottom": 487.88,
+            "coordinate_origin": "top_left"
+          },
+          "content": "56",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/30",
+          "type": "TEXT",
+          "reading_order": 28,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 493.7,
+            "right": 697.27,
+            "bottom": 521.13,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Statement of Accounting Officer's responsibilities",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/31",
+          "type": "TEXT",
+          "reading_order": 29,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1079.93,
+            "top": 489.55,
+            "right": 1118.95,
+            "bottom": 524.46,
+            "coordinate_origin": "top_left"
+          },
+          "content": "81",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/32",
+          "type": "TEXT",
+          "reading_order": 30,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 162.7,
+            "top": 531.1,
+            "right": 495.56,
+            "bottom": 556.04,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Remuneration and staff report",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/33",
+          "type": "TEXT",
+          "reading_order": 31,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1075.78,
+            "top": 526.12,
+            "right": 1118.95,
+            "bottom": 560.19,
+            "coordinate_origin": "top_left"
+          },
+          "content": "83",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/34",
+          "type": "TEXT",
+          "reading_order": 32,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 566.01,
+            "right": 669.87,
+            "bottom": 594.27,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Parliamentary Accountability and Audit Report",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/35",
+          "type": "TEXT",
+          "reading_order": 33,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1066.65,
+            "top": 562.69,
+            "right": 1118.95,
+            "bottom": 597.6,
+            "coordinate_origin": "top_left"
+          },
+          "content": "106",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/36",
+          "type": "TEXT",
+          "reading_order": 34,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 162.7,
+            "top": 605.08,
+            "right": 667.38,
+            "bottom": 630.01,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Other parliamentary accountability disclosures",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/37",
+          "type": "TEXT",
+          "reading_order": 35,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1073.29,
+            "top": 600.09,
+            "right": 1118.12,
+            "bottom": 634.17,
+            "coordinate_origin": "top_left"
+          },
+          "content": "117",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/38",
+          "type": "TEXT",
+          "reading_order": 36,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 639.15,
+            "right": 655.76,
+            "bottom": 667.41,
+            "coordinate_origin": "top_left"
+          },
+          "content": "The Certificate and Report of the Comptroller",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/39",
+          "type": "TEXT",
+          "reading_order": 37,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 162.7,
+            "top": 667.41,
+            "right": 672.36,
+            "bottom": 692.35,
+            "coordinate_origin": "top_left"
+          },
+          "content": "and Auditor General to the House of Commons",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/40",
+          "type": "TEXT",
+          "reading_order": 38,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1069.14,
+            "top": 661.59,
+            "right": 1118.95,
+            "bottom": 697.33,
+            "coordinate_origin": "top_left"
+          },
+          "content": "125",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/41",
+          "type": "TEXT",
+          "reading_order": 39,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.87,
+            "top": 703.15,
+            "right": 403.42,
+            "bottom": 730.58,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Financial Statements",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/42",
+          "type": "TEXT",
+          "reading_order": 40,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1069.97,
+            "top": 698.17,
+            "right": 1118.95,
+            "bottom": 734.74,
+            "coordinate_origin": "top_left"
+          },
+          "content": "141",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/43",
+          "type": "TEXT",
+          "reading_order": 41,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 741.39,
+            "right": 903.96,
+            "bottom": 772.14,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE)",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/44",
+          "type": "TEXT",
+          "reading_order": 42,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1067.48,
+            "top": 738.89,
+            "right": 1118.95,
+            "bottom": 774.63,
+            "coordinate_origin": "top_left"
+          },
+          "content": "142",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/45",
+          "type": "TEXT",
+          "reading_order": 43,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.87,
+            "top": 780.45,
+            "right": 721.34,
+            "bottom": 807.88,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Consolidated Statement of Financial Position (SoFP)",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/46",
+          "type": "TEXT",
+          "reading_order": 44,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1066.65,
+            "top": 775.46,
+            "right": 1118.12,
+            "bottom": 811.2,
+            "coordinate_origin": "top_left"
+          },
+          "content": "143",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/47",
+          "type": "TEXT",
+          "reading_order": 45,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 816.19,
+            "right": 857.47,
+            "bottom": 845.28,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Consolidated Statement of Changes in Taxpayers' Equity (SoCTE)",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/48",
+          "type": "TEXT",
+          "reading_order": 46,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1064.99,
+            "top": 812.86,
+            "right": 1118.95,
+            "bottom": 847.77,
+            "coordinate_origin": "top_left"
+          },
+          "content": "144",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/49",
+          "type": "TEXT",
+          "reading_order": 47,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 851.93,
+            "right": 857.47,
+            "bottom": 882.68,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Consolidated Statement of Changes in Taxpayers' Equity (SoCTE)",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/50",
+          "type": "TEXT",
+          "reading_order": 48,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1066.65,
+            "top": 849.43,
+            "right": 1118.95,
+            "bottom": 884.34,
+            "coordinate_origin": "top_left"
+          },
+          "content": "145",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/51",
+          "type": "TEXT",
+          "reading_order": 49,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 889.33,
+            "right": 643.31,
+            "bottom": 917.59,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Consolidated Statement of Cashflows (SoCF)",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/52",
+          "type": "TEXT",
+          "reading_order": 50,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1066.65,
+            "top": 886.01,
+            "right": 1118.95,
+            "bottom": 920.91,
+            "coordinate_origin": "top_left"
+          },
+          "content": "146",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/53",
+          "type": "TEXT",
+          "reading_order": 51,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 926.73,
+            "right": 512.16,
+            "bottom": 953.33,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Notes to the Resource Accounts",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/54",
+          "type": "TEXT",
+          "reading_order": 52,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1066.65,
+            "top": 922.58,
+            "right": 1118.95,
+            "bottom": 958.32,
+            "coordinate_origin": "top_left"
+          },
+          "content": "147",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/55",
+          "type": "TEXT",
+          "reading_order": 53,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 158.54,
+            "top": 960.81,
+            "right": 266.46,
+            "bottom": 994.05,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Annexes",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/56",
+          "type": "TEXT",
+          "reading_order": 54,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1066.65,
+            "top": 959.15,
+            "right": 1118.95,
+            "bottom": 994.05,
+            "coordinate_origin": "top_left"
+          },
+          "content": "217",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/57",
+          "type": "TEXT",
+          "reading_order": 55,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 1003.2,
+            "right": 537.89,
+            "bottom": 1032.29,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Annex A: Additional spending data",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/58",
+          "type": "TEXT",
+          "reading_order": 56,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1066.65,
+            "top": 999.87,
+            "right": 1118.12,
+            "bottom": 1034.78,
+            "coordinate_origin": "top_left"
+          },
+          "content": "218",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/59",
+          "type": "TEXT",
+          "reading_order": 57,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 1041.43,
+            "right": 411.72,
+            "bottom": 1068.86,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Annex B: Sustainability",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/60",
+          "type": "TEXT",
+          "reading_order": 58,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1063.33,
+            "top": 1036.44,
+            "right": 1118.12,
+            "bottom": 1070.52,
+            "coordinate_origin": "top_left"
+          },
+          "content": "223",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/61",
+          "type": "TEXT",
+          "reading_order": 59,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 1078.83,
+            "right": 904.79,
+            "bottom": 1103.77,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Annex C: UKAR Retirements benefit assets and obligations – 2024-25",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/62",
+          "type": "TEXT",
+          "reading_order": 60,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1061.67,
+            "top": 1073.84,
+            "right": 1117.29,
+            "bottom": 1107.92,
+            "coordinate_origin": "top_left"
+          },
+          "content": "230",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/63",
+          "type": "TEXT",
+          "reading_order": 61,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.87,
+            "top": 1115.4,
+            "right": 347.8,
+            "bottom": 1140.34,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Trust Statement",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/64",
+          "type": "TEXT",
+          "reading_order": 62,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1061.67,
+            "top": 1109.58,
+            "right": 1118.12,
+            "bottom": 1144.49,
+            "coordinate_origin": "top_left"
+          },
+          "content": "237",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/65",
+          "type": "TEXT",
+          "reading_order": 63,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 1153.64,
+            "right": 517.97,
+            "bottom": 1181.89,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Foreword to the Trust Statement",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/66",
+          "type": "TEXT",
+          "reading_order": 64,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1062.5,
+            "top": 1151.14,
+            "right": 1118.12,
+            "bottom": 1185.22,
+            "coordinate_origin": "top_left"
+          },
+          "content": "238",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/67",
+          "type": "TEXT",
+          "reading_order": 65,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 1190.21,
+            "right": 655.76,
+            "bottom": 1218.46,
+            "coordinate_origin": "top_left"
+          },
+          "content": "The Certificate and Report of the Comptroller",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/68",
+          "type": "TEXT",
+          "reading_order": 66,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 1216.8,
+            "right": 673.19,
+            "bottom": 1245.06,
+            "coordinate_origin": "top_left"
+          },
+          "content": "and Auditor General to the House of Commons",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/69",
+          "type": "TEXT",
+          "reading_order": 67,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1069.14,
+            "top": 1214.31,
+            "right": 1117.29,
+            "bottom": 1247.55,
+            "coordinate_origin": "top_left"
+          },
+          "content": "241",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/70",
+          "type": "TEXT",
+          "reading_order": 68,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 1253.37,
+            "right": 591.85,
+            "bottom": 1281.63,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Statement of Revenue and Expenditure",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/71",
+          "type": "TEXT",
+          "reading_order": 69,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1063.33,
+            "top": 1251.71,
+            "right": 1117.29,
+            "bottom": 1283.29,
+            "coordinate_origin": "top_left"
+          },
+          "content": "246",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/72",
+          "type": "TEXT",
+          "reading_order": 70,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.87,
+            "top": 1291.61,
+            "right": 500.54,
+            "bottom": 1316.54,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Statement of Financial Position",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/73",
+          "type": "TEXT",
+          "reading_order": 71,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1062.5,
+            "top": 1287.45,
+            "right": 1118.12,
+            "bottom": 1321.53,
+            "coordinate_origin": "top_left"
+          },
+          "content": "246",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/74",
+          "type": "TEXT",
+          "reading_order": 72,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 1326.51,
+            "right": 434.96,
+            "bottom": 1353.94,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Statement of Cash Flows",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/75",
+          "type": "TEXT",
+          "reading_order": 73,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1063.33,
+            "top": 1323.19,
+            "right": 1118.12,
+            "bottom": 1358.1,
+            "coordinate_origin": "top_left"
+          },
+          "content": "247",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/76",
+          "type": "TEXT",
+          "reading_order": 74,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 160.21,
+            "top": 1363.08,
+            "right": 806.01,
+            "bottom": 1391.34,
+            "coordinate_origin": "top_left"
+          },
+          "content": "A: Reconciliation of net cash flow to movement in net funds",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/77",
+          "type": "TEXT",
+          "reading_order": 75,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1064.16,
+            "top": 1360.59,
+            "right": 1118.12,
+            "bottom": 1394.67,
+            "coordinate_origin": "top_left"
+          },
+          "content": "247",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/78",
+          "type": "TEXT",
+          "reading_order": 76,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.04,
+            "top": 1401.32,
+            "right": 478.12,
+            "bottom": 1427.08,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Notes to the Trust Statement",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/79",
+          "type": "TEXT",
+          "reading_order": 77,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 1061.67,
+            "top": 1397.16,
+            "right": 1118.12,
+            "bottom": 1431.24,
+            "coordinate_origin": "top_left"
+          },
+          "content": "248",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/80",
+          "type": "TEXT",
+          "reading_order": 78,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 161.87,
+            "top": 1438.72,
+            "right": 859.96,
+            "bottom": 1463.65,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Annex A: Accounts direction given by HM Treasury in accordance",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/81",
+          "type": "TEXT",
+          "reading_order": 79,
+          "hierarchy": 3,
+          "bbox": {
+            "left": 159.38,
+            "top": 1462.82,
+            "right": 856.64,
+            "bottom": 1491.08,
+            "coordinate_origin": "top_left"
+          },
+          "content": "with section 2 of the Exchequer and Audit Departments Act 1921",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/82",
+          "type": "TEXT",
+          "reading_order": 80,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 1089.89,
+            "top": 147.94,
+            "right": 1118.12,
+            "bottom": 177.87,
+            "coordinate_origin": "top_left"
+          },
+          "content": "4",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/83",
+          "type": "TEXT",
+          "reading_order": 81,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 1069.14,
+            "top": 1460.33,
+            "right": 1117.29,
+            "bottom": 1492.74,
+            "coordinate_origin": "top_left"
+          },
+          "content": "251",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/texts/86",
+          "type": "SECTION_HEADER",
+          "reading_order": 82,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.04,
+            "top": 73.97,
+            "right": 1035.11,
+            "bottom": 128.0,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Foreword by the Treasury Lords Minister",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/3",
+          "type": "PICTURE",
+          "reading_order": 83,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 163.44,
+            "top": 241.21,
+            "right": 567.67,
+            "bottom": 476.73,
+            "coordinate_origin": "top_left"
+          },
+          "content": "PICTURE: A head-and-shoulders portrait of a man with short brown hair, wearing a dark suit, white shirt, and grey tie. The background is a solid light pink color.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/87",
+          "type": "CAPTION",
+          "reading_order": 84,
+          "hierarchy": 2,
+          "bbox": {
+            "left": 161.87,
+            "top": 483.73,
+            "right": 471.48,
+            "bottom": 529.44,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Lord Livermore Financial Secretary to the Treasury",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/4",
+          "type": "PICTURE",
+          "reading_order": 85,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 114.33,
+            "top": 582.67,
+            "right": 158.22,
+            "bottom": 618.83,
+            "coordinate_origin": "top_left"
+          },
+          "content": "PICTURE: A large red quotation mark symbol.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/88",
+          "type": "TEXT",
+          "reading_order": 86,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 152.73,
+            "top": 592.61,
+            "right": 616.75,
+            "bottom": 894.32,
+            "coordinate_origin": "top_left"
+          },
+          "content": "We now look ahead to another year of national renewal. While there will be challenges along the way, I am confident that HM Treasury will again rise to the moment with the same energy and professionalism that it has shown throughout the first year of this new government.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/89",
+          "type": "TEXT",
+          "reading_order": 87,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 650.78,
+            "top": 240.2,
+            "right": 1110.64,
+            "bottom": 472.92,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Since taking office one year ago, this government's number one mission has been to deliver higher economic growth and drive-up living standards for working people. From day one, HM Treasury has taken action to fulfil that mission, and I am proud of the hard work and dedication of staff in what has been an extremely busy year for the department.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/90",
+          "type": "TEXT",
+          "reading_order": 88,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.95,
+            "top": 492.87,
+            "right": 1109.81,
+            "bottom": 701.49,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Our work has come against the backdrop of significant change in the global economy, with new trade headwinds and threats to security leading to rising uncertainty across the world. The UK has not been immune to these challenges but we are confronting them from a position of strength.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/91",
+          "type": "TEXT",
+          "reading_order": 89,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.12,
+            "top": 722.27,
+            "right": 1099.85,
+            "bottom": 957.48,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Stability has been at the heart of our approach. We took difficult decisions in the Budget last October to fix the foundations of our economy and repair the public finances. Our reforms to the fiscal framework – the biggest since 2010 – have provided confidence and certainty to investors and markets, including through our non-negotiable fiscal rules.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/92",
+          "type": "TEXT",
+          "reading_order": 90,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.95,
+            "top": 976.6,
+            "right": 1112.3,
+            "bottom": 1417.11,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Delivering stability has provided the foundation upon which we have taken forward our agenda for growth and reform, including in the multi-year Spending Review. The Review cut government waste and duplication through the first zero-based assessment of spending in eighteen years. It invested in the priorities of working people; providing significant new support for our NHS and for our defence and security. And it delivered £l13 billion of new public investment in infrastructure to secure long-term growth, building on the record levels of private capital committed at the International Investment Summit and through the National Wealth Fund.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/5",
+          "type": "PICTURE",
+          "reading_order": 91,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 563.38,
+            "top": 866.65,
+            "right": 607.68,
+            "bottom": 901.76,
+            "coordinate_origin": "top_left"
+          },
+          "content": "PICTURE: Two large red quotation marks.",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/texts/95",
+          "type": "TEXT",
+          "reading_order": 92,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.04,
+            "top": 79.79,
+            "right": 610.94,
+            "bottom": 415.57,
+            "coordinate_origin": "top_left"
+          },
+          "content": "New investment must go hand in hand with reform of our economy, to make it easier for businesses to raise finance, to grow and to build. That is why we are streamlining regulation, including in the planning system, boosting skills training, and reforming the pensions market through the Mansion House Accord. Our modern industrial strategy and 10-year infrastructure strategy have given firms the confidence to invest in Britain and create more highly-skilled jobs over the long-term.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/96",
+          "type": "TEXT",
+          "reading_order": 93,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.04,
+            "top": 437.18,
+            "right": 615.09,
+            "bottom": 850.27,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Internationally, our support for Ukraine remains ironclad, and we continue to provide £3 billion a year in military support for as long as it takes, as well as £2.26 billion in support, backed by the profits of immobilised Russian sovereign assets. We have led efforts to maintain global economic stability and ensure that the proceeds of growth are evenly shared, including through reform of international multilateral organisations. And on trade, we have protected British jobs and investment, including in our leading aerospace and automotive sectors, through major deals with the United States, the European Union and India.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/97",
+          "type": "TEXT",
+          "reading_order": 94,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.04,
+            "top": 873.54,
+            "right": 581.05,
+            "bottom": 951.67,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Just as the global landscape continues to evolve, so does the Treasury. We are becoming smaller and more agile;",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/98",
+          "type": "TEXT",
+          "reading_order": 95,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 650.78,
+            "top": 79.79,
+            "right": 1067.48,
+            "bottom": 208.62,
+            "coordinate_origin": "top_left"
+          },
+          "content": "returning closer to the size we were before the pandemic. The new department will be more focused, empowered, and equipped to address complex national challenges.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/99",
+          "type": "TEXT",
+          "reading_order": 96,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 650.78,
+            "top": 230.23,
+            "right": 1094.87,
+            "bottom": 488.72,
+            "coordinate_origin": "top_left"
+          },
+          "content": "At the same time, we have continued to develop an expanded presence outside of London, notably at the Darlington Economic Campus – ensuring access to the best talent from across the country – and we have welcomed colleagues from the new National Infrastructure & Service Transformation Authority, who bring oversight of infrastructure strategy and delivery together for the first time.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/100",
+          "type": "TEXT",
+          "reading_order": 97,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.95,
+            "top": 509.49,
+            "right": 1105.66,
+            "bottom": 795.41,
+            "coordinate_origin": "top_left"
+          },
+          "content": "We now look ahead to another year of national renewal. While there will be challenges along the way, I am confident that HM Treasury will again rise to the moment with the same energy and professionalism that it has shown throughout the first year of this new government. Guided by fair and responsible choices, delivered in the national interest, we will continue to provide the change that Britain demands.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/101",
+          "type": "SECTION_HEADER",
+          "reading_order": 98,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 653.27,
+            "top": 867.72,
+            "right": 827.59,
+            "bottom": 892.65,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Lord Livermore",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/102",
+          "type": "TEXT",
+          "reading_order": 99,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 650.78,
+            "top": 894.32,
+            "right": 1023.49,
+            "bottom": 946.68,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Financial Secretary to the Treasury 17 July 2025",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/texts/104",
+          "type": "SECTION_HEADER",
+          "reading_order": 100,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.87,
+            "top": 73.97,
+            "right": 465.67,
+            "bottom": 127.17,
+            "coordinate_origin": "top_left"
+          },
+          "content": "HM Treasury...",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/6",
+          "type": "PICTURE",
+          "reading_order": 101,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 164.31,
+            "top": 242.59,
+            "right": 1108.81,
+            "bottom": 1561.06,
+            "coordinate_origin": "top_left"
+          },
+          "content": "..at a glance\n1.3% GDP growth in 2024-25\n2.4% CPI Inflation in 2024-25\n2.6% Increase Real Household Disposable Income\n16.3% Increase National minimum wage\n£2.26bn ERA commitment to Ukraine\n2.5% Of GDP committed to Defence Spending from April 2027\n£27.8bn Capacity for National Wealth Fund\n£100bn Increase In capital investment at Autumn Budget\n£65bn Total Managed Expenditure\n3,393 Parliamentary Questions answered\n4.1% Gender Pay Gap (mean gap HMT core)\n340 Darlington employees against target (335)",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 8,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/pictures/7",
+          "type": "PICTURE",
+          "reading_order": 102,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 114.18,
+            "top": 583.61,
+            "right": 157.42,
+            "bottom": 619.86,
+            "coordinate_origin": "top_left"
+          },
+          "content": "PICTURE: A large red quotation mark symbol.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/135",
+          "type": "SECTION_HEADER",
+          "reading_order": 103,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 158.54,
+            "top": 74.8,
+            "right": 1015.19,
+            "bottom": 125.5,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Statement by the Permanent Secretary",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/8",
+          "type": "PICTURE",
+          "reading_order": 104,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 163.3,
+            "top": 241.7,
+            "right": 567.46,
+            "bottom": 476.32,
+            "coordinate_origin": "top_left"
+          },
+          "content": "PICTURE: A head-and-shoulders portrait of a man with short grey hair, wearing glasses, a dark suit, a white shirt, and a teal patterned tie. He is smiling slightly. The background is a solid light peach color.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/136",
+          "type": "CAPTION",
+          "reading_order": 105,
+          "hierarchy": 2,
+          "bbox": {
+            "left": 161.87,
+            "top": 483.73,
+            "right": 493.9,
+            "bottom": 528.61,
+            "coordinate_origin": "top_left"
+          },
+          "content": "James Bowler CB Permanent Secretary to the Treasury",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/137",
+          "type": "TEXT",
+          "reading_order": 106,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 151.9,
+            "top": 593.44,
+            "right": 624.22,
+            "bottom": 963.3,
+            "coordinate_origin": "top_left"
+          },
+          "content": "HM Treasury concluded the delivery of the 2025 Spending Review in July for all departments setting out 3-year budgets and 5-year capital budgets alongside a 10-year Infrastructure Strategy. This has been a significant endeavour, reflecting the culmination of an extensive planning process that began last July.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/9",
+          "type": "PICTURE",
+          "reading_order": 107,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 282.46,
+            "top": 933.89,
+            "right": 325.65,
+            "bottom": 970.78,
+            "coordinate_origin": "top_left"
+          },
+          "content": "\"",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/138",
+          "type": "TEXT",
+          "reading_order": 108,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.95,
+            "top": 239.37,
+            "right": 1104.0,
+            "bottom": 525.29,
+            "coordinate_origin": "top_left"
+          },
+          "content": "This year, HM Treasury has demonstrated professionalism and adaptability in managing a sound transition to a new government and ensuring stability for the nation's finances and public services. Our staff have responded with commitment and agility, maintaining focus on delivering the government's objectives through a period of significant change and ongoing economic uncertainty.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/139",
+          "type": "TEXT",
+          "reading_order": 109,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.95,
+            "top": 546.9,
+            "right": 1113.13,
+            "bottom": 1502.72,
+            "coordinate_origin": "top_left"
+          },
+          "content": "HM Treasury's central mission has been to drive economic growth and raise living standards enhanced through the Chancellor's leadership of the government's Growth Mission. In addition, we have an objective to build and maintain strong public finances and deliver economic and financial stability. This was underpinned by several key moments in 2024-25. In July the government looked to reset public finances: then the Autumn Budget set out a responsible fiscal path, prioritising investment while maintaining fiscal discipline; Spending Review phase 1 provided clarity and certainty for departmental budgets, supporting delivery of government priorities; and the Mansion House reforms advanced our vision for a more dynamic and internationally competitive financial services sector. We are developing the first-ever Financial Services Growth and Competitiveness Strategy outlining how the financial services sector will drive innovation, growth, and new opportunities across the UK as part of the Industrial Strategy. The Chancellor's interventions on growth articulated the government's strategic approach to unlocking investment, boosting productivity, and ensuring the benefits of growth are felt across every region of the UK—providing clear direction for the Growth Mission going forward. Progress on key manifesto commitments, such as the creation of a National Wealth Fund and the launch of a major programme of planning reform, further reinforced our commitment to sustainable, inclusive growth.",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/texts/142",
+          "type": "TEXT",
+          "reading_order": 110,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.87,
+            "top": 178.7,
+            "right": 608.45,
+            "bottom": 359.06,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Despite challenging global and domestic conditions, we have continued to deliver for the people of the UK. Inflation has eased from recent highs, and we have worked in close coordination with partners to support households and businesses throughout.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/143",
+          "type": "TEXT",
+          "reading_order": 111,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 160.21,
+            "top": 381.5,
+            "right": 612.6,
+            "bottom": 639.15,
+            "coordinate_origin": "top_left"
+          },
+          "content": "We have strengthened the fiscal framework, enhanced independent scrutiny, and launched the Office for Value for Money (OVfM) to provide a dedicated focus on driving efficiency, transparency, and accountability across government spending. Repairing and safeguarding the public finances remains a core priority, alongside targeted tax reforms.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/144",
+          "type": "TEXT",
+          "reading_order": 112,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.04,
+            "top": 660.76,
+            "right": 609.28,
+            "bottom": 1048.91,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Internationally, HM Treasury has played a leading role in responding to geopolitical events, including ongoing support for Ukraine, including announcing the UK's Extraordinary Revenue Acceleration (ERA) loan to Ukraine and efforts to maintain global financial stability, an Economic and Fiscal Dialogue with China and engagement with the European Union as part of the government's reset. We have continued to deliver key reforms in the financial services sector, unlocking new pensions investment, advancing green finance ambitions, and supporting innovation.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/145",
+          "type": "TEXT",
+          "reading_order": 113,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 161.87,
+            "top": 1071.35,
+            "right": 616.75,
+            "bottom": 1407.14,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Our people remain at the heart of our achievements. We have expanded our presence outside London, particularly through the continued growth of the Darlington Economic Campus (DEC). The announcement of the Brunswick site in 2024-25 reaffirmed our sustained commitment to building a strong, diverse, and resilient HM Treasury presence in the North East. We have also invested in skills, diversity and wellbeing, ensuring HM Treasury remains a modern, inclusive and resilient organisation.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/146",
+          "type": "TEXT",
+          "reading_order": 114,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.95,
+            "top": 79.79,
+            "right": 1085.74,
+            "bottom": 388.98,
+            "coordinate_origin": "top_left"
+          },
+          "content": "This year, we undertook significant preparations for the establishment of the National Infrastructure & Service Transformation Authority (NISTA), which will come into being in 2025-26. These preparations have involved close collaboration across government to ensure the new Authority will drive delivery of major infrastructure and public service transformation projects, strengthening the department's ability to deliver long-term value for the public.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/147",
+          "type": "TEXT",
+          "reading_order": 115,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 651.61,
+            "top": 411.42,
+            "right": 1088.23,
+            "bottom": 591.78,
+            "coordinate_origin": "top_left"
+          },
+          "content": "In addition, the appointment of the Covid Corruption Commissioner marked a further step in HM Treasury's efforts to protect the integrity of public spending, enabling more robust investigation and recovery of funds lost to fraud during the pandemic.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/148",
+          "type": "TEXT",
+          "reading_order": 116,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 649.95,
+            "top": 614.22,
+            "right": 1108.98,
+            "bottom": 1442.04,
+            "coordinate_origin": "top_left"
+          },
+          "content": "HM Treasury concluded the delivery of the 2025 Spending Review in July for all departments setting out 3-year budgets and 5-year capital budgets alongside a 10-year Infrastructure Strategy. This has been a significant endeavour, reflecting the culmination of an extensive planning process that began last July. This review is pivotal as it transitions macroeconomic fiscal policy into detailed departmental spending plans, setting multi-year budgets for over 20 departments with a total expenditure limit exceeding £700 billion by the final year. The process involved negotiations and collaboration with departments and stakeholders, amidst a volatile global economy and complex geopolitical shifts. The review delivers a credible, fully funded plan prioritising national security, public services, economic growth, and infrastructure. The dedication and professionalism of Treasury colleagues has been instrumental in achieving this outcome, underscoring the department's commitment to effective fiscal management and long-term planning. For HM Treasury itself we have conducted a zero-based review on where we might prioritise as we look to get slightly smaller from historical highs and best work to deliver the Government's priorities.",
+          "status": "success",
+          "error": null
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "page_size": {
+        "width": 1275.0,
+        "height": 1649.0
+      },
+      "regions": [
+        {
+          "region_id": "#/texts/151",
+          "type": "TEXT",
+          "reading_order": 117,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 159.38,
+            "top": 76.47,
+            "right": 605.96,
+            "bottom": 208.62,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Thank you to all colleagues from London, Darlington and Norwich for your hard work and dedication over the past year. Together, we continue to deliver for the prosperity and security of the UK.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/152",
+          "type": "CAPTION",
+          "reading_order": 118,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 159.38,
+            "top": 280.1,
+            "right": 562.79,
+            "bottom": 335.78,
+            "coordinate_origin": "top_left"
+          },
+          "content": "James Bowler CB Permanent Secretary to the Treasury",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/texts/153",
+          "type": "TEXT",
+          "reading_order": 119,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 160.21,
+            "top": 329.14,
+            "right": 295.51,
+            "bottom": 359.89,
+            "coordinate_origin": "top_left"
+          },
+          "content": "17 July 2025",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/10",
+          "type": "PICTURE",
+          "reading_order": 120,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 163.0,
+            "top": 482.2,
+            "right": 1112.03,
+            "bottom": 998.32,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Four people standing outside a building.\nA woman in a navy suit shakes hands with a man in a navy suit.\nA woman in a black suit stands next to them.\nA woman in a white jacket stands next to her.\nTwo black cars are parked in the background.\nTwo black lamp posts are on either side of the group.",
+          "status": "success",
+          "error": null
+        },
+        {
+          "region_id": "#/pictures/11",
+          "type": "PICTURE",
+          "reading_order": 121,
+          "hierarchy": 1,
+          "bbox": {
+            "left": 163.53,
+            "top": 1042.58,
+            "right": 1112.96,
+            "bottom": 1562.23,
+            "coordinate_origin": "top_left"
+          },
+          "content": "Two people walking in a hallway.\nA man in a blue suit and green tie walks alongside a woman in a dark suit and purple top.\nA woman in an orange dress walks behind them.\nYellow fire safety boxes are mounted on the wall.\nGlass panels line the hallway.",
+          "status": "success",
+          "error": null
+        }
+      ]
+    }
+  ],
+  "email_uuid": "367f8b9d-61fd-44e0-9190-76157a68bb13",
+  "scan": {
+    "verdict": "clean",
+    "detail": null
+  },
+  "attachment_sha256": "c6be559fad67fd9ef0a9f1cb0414f11345635a2720382ae74c10b1dbe1077677",
+  "parse_uuid": "c6399e96-93cc-4485-afc8-62360e188f09",
+  "pdf_uuid": "c6399e96-93cc-4485-afc8-62360e188f09",
+  "chunk_metadata": {
+    "email_uuid": "367f8b9d-61fd-44e0-9190-76157a68bb13",
+    "pdf_uuid": "c6399e96-93cc-4485-afc8-62360e188f09",
+    "filename": "c6be559fad67fd9ef0a9f1cb0414f11345635a2720382ae74c10b1dbe1077677_fin10.pdf",
+    "attachment_sha256": "c6be559fad67fd9ef0a9f1cb0414f11345635a2720382ae74c10b1dbe1077677"
+  },
+  "saved_path": "D:/vec2text/storage/emails/367f8b9d-61fd-44e0-9190-76157a68bb13/parsed_c6be559fad67fd9ef0a9f1cb0414f11345635a2720382ae74c10b1dbe1077677.json"
+}

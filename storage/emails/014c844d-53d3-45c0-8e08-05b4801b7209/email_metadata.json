@@ -1,0 +1,94 @@
+{
+  "uuid": "014c844d-53d3-45c0-8e08-05b4801b7209",
+  "email": {
+    "id": "014c844d-53d3-45c0-8e08-05b4801b7209",
+    "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+    "messages": [
+      {
+        "cc": [],
+        "to": [
+          {
+            "name": "Finance Analyst",
+            "email": "analyst@example.invalid"
+          }
+        ],
+        "bcc": [],
+        "body": "Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.",
+        "from": {
+          "name": "Finance Review Lead",
+          "email": "finance.review@example.invalid"
+        },
+        "source": "quoted_body",
+        "sent_at": "2026-12-01T10:00:00+05:30",
+        "subject": "Finance review | HM Treasury 2024-25 annual accounts",
+        "summary": "The email was sent by Finance Review Lead (finance.review@example.invalid) to Finance Analyst (analyst@example.invalid) on December 1, 2026, at 10:00 IST, with the subject \"Finance review | HM Treasury 2024-25 annual accounts\". The sender requests the recipient to prepare an initial review using the Core Department and Agencies figures to compare year-on-year results and understand financial risks. The sender explicitly states that the final scope and deadline will be confirmed in a follow-up message and warns that estimates, actual outturn, assets, liabilities, and audit findings must not be confused during the review. No earlier instructions were withdrawn or replaced, and no attachments were mentioned in the text.",
+        "sent_raw": "1 December 2026 10:00 IST",
+        "sequence": 1,
+        "in_reply_to": null
+      },
+      {
+        "cc": [],
+        "to": [
+          {
+            "name": "Finance Review Lead",
+            "email": "finance.review@example.invalid"
+          }
+        ],
+        "bcc": [],
+        "body": "I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.",
+        "from": {
+          "name": "Finance Analyst",
+          "email": "analyst@example.invalid"
+        },
+        "source": "quoted_body",
+        "sent_at": "2026-12-02T14:00:00+05:30",
+        "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+        "summary": "The email was sent by Finance Analyst (analyst@example.invalid) to Finance Review Lead (finance.review@example.invalid) on December 1, 2026, at 14:00 IST, with the subject \"RE: Finance review | HM Treasury 2024-25 annual accounts\". The sender states that the annual accounts are ready for review and include charts, comparative financial statements, rotated expenditure tables, and audit commentary, noting that the exact Group and Core columns will be checked separately. The sender requests confirmation regarding which scope and comparator should be used and indicates that no completed internal reconciliation or signed approval has been received. No earlier instructions were withdrawn or replaced in this message.",
+        "sent_raw": "2 December 2026 14:00 IST",
+        "sequence": 2,
+        "in_reply_to": {
+          "name": "Finance Review Lead",
+          "email": "finance.review@example.invalid"
+        }
+      },
+      {
+        "cc": [],
+        "to": [
+          {
+            "name": "Analysis Team",
+            "email": "analysis@example.invalid"
+          }
+        ],
+        "bcc": [],
+        "body": "Hi team,\n\nPlease prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.\n\nThe review must answer these questions from the conversation and attachment:\n\nQ1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?\nQ2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.\nQ3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.\nQ4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.\nQ5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.\nQ6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.\nQ7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.\nQ8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.\nQ9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?\n\nPlease give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.\n\nFor Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.\n\nRegards,\nFinance Review Lead",
+        "from": {
+          "name": "Finance Review Lead",
+          "email": "finance.review@example.invalid"
+        },
+        "source": "headers",
+        "sent_at": "2026-12-03T11:30:00+05:30",
+        "subject": "RE: Finance review | HM Treasury 2024-25 annual accounts",
+        "summary": "The email was sent by Finance Review Lead (finance.review@example.invalid) to Analysis Team (analysis@example.invalid) on Thursday, 03 December 2026, at 11:30:00 +0530, with the subject \"RE: Finance review | HM Treasury 2024-25 annual accounts\". The sender requests the team to prepare a finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf), specifically utilizing Departmental Group figures and restated 2023-24 comparatives while withdrawing an earlier instruction to use core-only figures. The sender outlines nine specific questions requiring answers with precise source references, including confirming the reporting scope, extracting GDP and expenditure data, calculating expenditure changes, reconciling financial position figures, comparing assets with graphics, analyzing outturn summaries, identifying auditor opinions, locating public correspondence, and addressing the internal review status. The sender specifies that the internal review deadline is 8 December 2026, 16:00 IST, notes that no signed internal approval or completed reconciliation has been provided in this thread, and explicitly instructs the team not to claim that the review is approved.",
+        "sent_raw": "Thu, 03 Dec 2026 11:30:00 +0530",
+        "sequence": 3,
+        "in_reply_to": {
+          "name": "Finance Analyst",
+          "email": "analyst@example.invalid"
+        }
+      }
+    ],
+    "message_id": "<csiq-financial-review-20261203@example.invalid>",
+    "attachments": [
+      {
+        "path": "storage/emails/014c844d-53d3-45c0-8e08-05b4801b7209/attachments/fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369_Financial.pdf",
+        "sha256": "fe89016601a8cee2c78a991c6269a2227c7e395a7dfa87435008db8c4ef35369",
+        "filename": "Financial.pdf",
+        "size_bytes": 36598469,
+        "content_type": "application/pdf"
+      }
+    ],
+    "in_reply_to": "Finance Analyst <analyst@example.invalid>",
+    "message_count": 3,
+    "consolidated_summary": "On 1 December 2026, the Finance Review Lead wrote to the Finance Analyst requesting an initial review using Core Department and Agencies figures while noting that the final scope and deadline would be confirmed later. The Finance Analyst replied on 2 December 2026 stating that the annual accounts were ready but asking for confirmation on the specific scope and comparator, noting that no completed internal reconciliation or signed approval had been received. On 3 December 2026, the Finance Review Lead addressed the Analysis Team, withdrawing the earlier instruction to use Core Department and Agencies figures and replacing it with a directive to use Departmental Group figures from the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). The Lead assigned nine specific tasks covering reporting periods, economic indicators, expenditure statements, financial positions, outturn summaries, auditor opinions, and public correspondence details, requiring precise source references for every material statement. The Lead explicitly set the internal review deadline for 8 December 2026 at 16:00 IST and clarified that no signed internal approval or completed reconciliation had been provided in the thread. The Lead further instructed the team not to claim the review is approved and to state if any information is not supported by the provided materials. The latest message concludes that the internal review is not approved because no signed internal approval or completed reconciliation has been provided."
+  }
+}

@@ -1,0 +1,9 @@
+1. Incoming email and attachment acquisition, preserving the original email conversation, metadata and attachment relationships.
+2. Virus and malware scanning, secure document admission, and appropriate quarantine or rejection of unsafe files.
+3. Complete document extraction, including text, tables, images, charts, scanned content, rotated pages, headers and footnotes.
+4. Intelligent semantic chunking without information loss or distortion of meaning, preserving contextual relationships and table structures.
+5. Reliable database storage with complete data integrity, original-source traceability and verifiable readback.
+6. Semantic indexing and accurate information retrieval from the stored data.
+7. AI-generated answers with correct numerical values, calculations, business context and precise original-source references.
+8. Independent verification of extraction accuracy, data completeness and answer correctness.
+9. Failure detection, interruption recovery and safe reprocessing without data loss, duplicate records or silent processing failures.

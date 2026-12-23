@@ -1,0 +1,74 @@
+{
+  "uuid": "d7b624fa-3b9f-40a6-9de2-1039b0b6de75",
+  "email": {
+    "id": "d7b624fa-3b9f-40a6-9de2-1039b0b6de75",
+    "subject": "Re: Technical Prequalification – End-to-End AI Document Intelligence",
+    "messages": [
+      {
+        "cc": [
+          {
+            "name": "Prakash Dhanapalan",
+            "email": "prakash.dhanapalan@mavens-i.com"
+          },
+          {
+            "name": "Vijay",
+            "email": "vijay@astraaa.com"
+          }
+        ],
+        "to": [
+          {
+            "name": "Suresh Veeraraghavan",
+            "email": "suresh.v@mavens-i.com"
+          },
+          {
+            "name": "Harikrishnan Ramamoorthy",
+            "email": "harikrishnan.r@mavens-i.com"
+          }
+        ],
+        "bcc": [],
+        "body": "Dear Suresh and Hari,\n\nBefore proceeding with our detailed enterprise software requirements and commercial discussions, we would like your team to demonstrate its technical capabilities through a practical assessment.\n\nPlease find attached the detailed technical requirements and a sample incoming email containing a complex 254-page financial PDF (since it is more than 25 MB I am sharing with Suresh via WhatsApp)\n\nYour solution must demonstrate the following complete, connected workflow:\n\n1.  Incoming email and attachment acquisition, preserving the original email conversation, metadata and attachment relationships.\n\n2.  Virus and malware scanning, secure document admission, and appropriate quarantine or rejection of unsafe files.\n\n3.  Complete document extraction, including text, tables, images, charts, scanned content, rotated pages, headers and footnotes.\n\n4.  Intelligent semantic chunking without information loss or distortion of meaning, preserving contextual relationships and table structures.\n\n5.  Reliable database storage with complete data integrity, original-source traceability and verifiable readback.\n\n6.  Semantic indexing and accurate information retrieval from the stored data.\n\n7.  AI-generated answers with correct numerical values, calculations, business context and precise original-source references.\n\n8.  Independent verification of extraction accuracy, data completeness and answer correctness.\n\n9.  Failure detection, interruption recovery and safe reprocessing without data loss, duplicate records or silent processing failures.\n\n10.\nAnalyse the Departmental Group's pension financial position for 2024-25 compared with 2023-24. Explain the composition of its net pension assets, including the amounts attributable to UKAR and the Royal Household. Reconcile the underlying assets and obligations, quantify the pension-related income statement credits and other comprehensive income movements, and identify any discrepancies that cannot be satisfactorily explained. Provide precise source citations and supporting calculations\n\n100% accuracy on the independently graded assessment and complete data conservation are mandatory acceptance requirements. No missing pages, fabricated information, incorrect table-cell attribution, unsupported conclusions or silent processing failures will be accepted.\n\nThe solution must process the actual PDF attachment from the supplied source email. Substituting another version of the document, hard-coding answers or manually correcting extraction results will not be accepted.\n\nYou may use suitable existing open-source frameworks, AI models and engineering tools. We prefer intelligent technology selection and integration over unnecessarily developing everything from scratch.\n\nWe expect a working end-to-end demonstration supported by measurable results, reproducible execution and independently verifiable evidence, rather than individual component demonstrations or theoretical explanations.\n\nWe will also evaluate the same solution using additional unseen questions, documents and failure scenarios to establish its reliability and general applicability.\n\nPlease review the attached requirements and confirm:\n\n*   Your proposed technical approach and technology stack.\n\n*   Estimated completion time.\n\n*   Hardware and infrastructure requirements.\n\n*   Commercial cost for completing this assessment.\n\n*   Any anticipated technical limitations and your proposed approach to overcoming them.\n\nThe outcome of this assessment will form the basis for proceeding with our broader enterprise software requirements.\n\n\nRegards,\nPrakash",
+        "from": {
+          "name": "Prakash",
+          "email": "prakash@astraaa.com"
+        },
+        "source": "quoted_body",
+        "sent_at": "2026-12-05T00:51:00",
+        "subject": "Technical Prequalification – End-to-End AI Document Intelligence",
+        "summary": "The email was sent by Prakash (prakash@astraaa.com) to Suresh Veeraraghavan (suresh.v@mavens-i.com) and Harikrishnan Ramamoorthy (harikrishnan.r@mavens-i.com) on Saturday, 5 December 2026 at 00:51, with the subject \"Technical Prequalification – End-to-End AI Document Intelligence\". Prakash requests that the recipients demonstrate their technical capabilities through a practical assessment using a provided sample incoming email containing a complex 254-page financial PDF, which was shared via WhatsApp due to its size exceeding 25 MB. The sender outlines a mandatory ten-step workflow that includes email acquisition, security scanning, complete document extraction, semantic chunking, database storage, indexing, AI-generated answers with precise citations, independent verification, and failure recovery, specifically requiring the analysis of the Departmental Group's pension financial position for 2024-25 compared with 2023-24. Prakash states that 100% accuracy on the independently graded assessment and complete data conservation are mandatory acceptance requirements, noting that substituting the document, hard-coding answers, or manually correcting results will not be accepted. The sender asks the team to confirm their proposed technical approach and technology stack, estimated completion time, hardware and infrastructure requirements, commercial cost, and any anticipated technical limitations, stating that this assessment will form the basis for proceeding with broader enterprise software requirements.",
+        "sent_raw": "Saturday, 5 December 2026 at 00:51",
+        "sequence": 1,
+        "in_reply_to": null
+      },
+      {
+        "cc": [],
+        "to": [
+          {
+            "name": "Senthil Kumar Rengaraj",
+            "email": "senthilkumar.rengaraj@mavens-i.com"
+          }
+        ],
+        "bcc": [],
+        "body": "",
+        "from": {
+          "name": "Suresh Veeraraghavan",
+          "email": "suresh.v@mavens-i.com"
+        },
+        "source": "headers",
+        "sent_at": "2026-12-21T10:30:06+00:00",
+        "subject": "Re: Technical Prequalification – End-to-End AI Document Intelligence",
+        "summary": null,
+        "sent_raw": "Mon, 21 Dec 2026 10:30:06 +0000",
+        "sequence": 2,
+        "in_reply_to": {
+          "name": "Prakash",
+          "email": "prakash@astraaa.com"
+        }
+      }
+    ],
+    "message_id": "<MA5P287MB63107AC89AB35293237DD23AA1592@MA5P287MB6310.INDP287.PROD.OUTLOOK.COM>",
+    "attachments": [],
+    "in_reply_to": "<MA5P287MB63101049BF948AEEC0A9F23CA1572@MA5P287MB6310.INDP287.PROD.OUTLOOK.COM>",
+    "message_count": 2,
+    "consolidated_summary": "Prakash sent an email on Saturday, 5 December 2026 to Suresh Veeraraghavan and Harikrishnan Ramamoorthy requesting a technical prequalification assessment for an end-to-end AI document intelligence solution. The message required the team to process a specific 254-page financial PDF attached to the email and demonstrate a complete workflow from acquisition to AI-generated answers with 100% accuracy. Prakash asked for confirmation of the proposed technical approach, estimated completion time, hardware requirements, commercial cost, and anticipated limitations. On Monday, 21 December 2026, Suresh Veeraraghavan forwarded this request to Senthil Kumar Rengaraj without adding any new instructions, comments, or changes to the original requirements. The latest message in the thread does not state any missing information, pending items, or changes to the status of the assessment."
+  }
+}

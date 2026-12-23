@@ -1,0 +1,44 @@
+{
+  "uuid": "367f8b9d-61fd-44e0-9190-76157a68bb13",
+  "email": {
+    "id": "367f8b9d-61fd-44e0-9190-76157a68bb13",
+    "subject": "Test EML",
+    "messages": [
+      {
+        "cc": [],
+        "to": [
+          {
+            "name": "Suresh Veeraraghavan",
+            "email": "suresh.v@mavens-i.com"
+          }
+        ],
+        "bcc": [],
+        "body": "Get\nQ1. What is the title of the report, and which period does it cover?\nQ2. Who wrote the Foreword, and what is their role?\nQ3. What was GDP growth in 2024-25, according to the infographic?\nQ4. What was CPI inflation in 2024-25?\nQ5. How many Parliamentary Questions were answered?\n\nOutlook for Mac<https://aka.ms/GetOutlookForMac>",
+        "from": {
+          "name": "Suresh Veeraraghavan",
+          "email": "suresh.v@mavens-i.com"
+        },
+        "source": "headers",
+        "sent_at": "2026-12-21T12:08:56+00:00",
+        "subject": "Test EML",
+        "summary": "The email was sent by Suresh Veeraraghavan (suresh.v@mavens-i.com) to Suresh Veeraraghavan (suresh.v@mavens-i.com) on Monday, December 21, 2026, at 12:08:56 +0000, with the subject \"Test EML\". The sender requests answers to five specific questions regarding a report, including its title and covered period, the author of the Foreword and their role, the GDP growth for 2024-25, the CPI inflation for 2024-25, and the number of Parliamentary Questions answered. The sender does not mention any attachments, deadlines, missing information, or changes to earlier instructions. No other recipients were copied or blind copied on this message.",
+        "sent_raw": "Mon, 21 Dec 2026 12:08:56 +0000",
+        "sequence": 1,
+        "in_reply_to": null
+      }
+    ],
+    "message_id": "<MA5P287MB631046C6E0F9AEA1B9A2BDBBA1592@MA5P287MB6310.INDP287.PROD.OUTLOOK.COM>",
+    "attachments": [
+      {
+        "path": "storage/emails/367f8b9d-61fd-44e0-9190-76157a68bb13/attachments/c6be559fad67fd9ef0a9f1cb0414f11345635a2720382ae74c10b1dbe1077677_fin10.pdf",
+        "sha256": "c6be559fad67fd9ef0a9f1cb0414f11345635a2720382ae74c10b1dbe1077677",
+        "filename": "fin10.pdf",
+        "size_bytes": 5269218,
+        "content_type": "application/pdf"
+      }
+    ],
+    "in_reply_to": null,
+    "message_count": 1,
+    "consolidated_summary": "On Monday, 21 December 2026, Suresh Veeraraghavan sent an email to himself with the subject \"Test EML\" containing five specific questions regarding a report. The message requested the title of the report and the period it covers, as well as the name and role of the person who wrote the Foreword. It also asked for the GDP growth figure for 2024-25 according to an infographic and the CPI inflation rate for the same period. Additionally, the email inquired about the number of Parliamentary Questions that were answered. No attachments were mentioned in this initial message, and no deadlines or approval statuses were provided. The email concluded with a link to Outlook for Mac but did not indicate any missing information or pending tasks. As this was the only message in the thread, the status of the requests remains open without any subsequent instructions to override or confirm them."
+  }
+}

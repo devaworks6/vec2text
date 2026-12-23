@@ -1,0 +1,13 @@
+/.env
+/app.py
+/astraPOC
+/astraPOC.zip
+/code231226.zip
+/debug_crops
+/img_txt.py
+/parsed_doc.json
+/parsed_docrange(0, 1).json
+/vec2text
+/vec2text.zip
+/venv
+/__pycache__

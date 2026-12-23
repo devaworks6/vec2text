@@ -1,0 +1,38 @@
+Hi team,
+
+Please prepare the finance review using the attached HM Treasury Annual Report and Accounts for the year ended 31 March 2025 (Financial.pdf). For our internal review, use the Departmental Group figures, not the Core Department and Agencies figures. Use the restated 2023-24 comparatives where the report identifies them. My earlier request to use the core-only figures is withdrawn.
+
+The review must answer these questions from the conversation and attachment:
+
+Q1. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?
+Q2. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.
+Q3. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.
+Q4. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.
+Q5. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.
+Q6. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.
+Q7. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.
+Q8. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.
+Q9. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?
+
+Please give every material statement a precise source reference: email message/date or original PDF page, and for table or visual figures the row, column, label or region. State if anything is not supported. I need a concise, accurate review, not a generic report summary.
+
+For Q9, the internal deadline is 8 December 2026, 16:00 IST. No signed internal approval or completed reconciliation has been provided in this thread. Please do not claim that the review is approved.
+
+Regards,
+Finance Review Lead
+
+----- Original Message -----
+From: Finance Analyst <analyst@example.invalid>
+Sent: 2 December 2026 14:00 IST
+To: Finance Review Lead <finance.review@example.invalid>
+Subject: RE: Finance review | HM Treasury 2024-25 annual accounts
+
+I have the annual accounts ready for review. The document includes charts, comparative financial statements, rotated expenditure tables and audit commentary. I will check the exact Group and Core columns separately. Could you confirm which scope and comparator we should use? No completed internal reconciliation or signed approval has been received.
+
+----- Original Message -----
+From: Finance Review Lead <finance.review@example.invalid>
+Sent: 1 December 2026 10:00 IST
+To: Finance Analyst <analyst@example.invalid>
+Subject: Finance review | HM Treasury 2024-25 annual accounts
+
+Please prepare an initial review using the Core Department and Agencies figures. I will confirm the final scope and deadline in a follow-up. The review will help us compare year-on-year results and understand the financial risks. We must not confuse estimates, actual outturn, assets, liabilities or audit findings.

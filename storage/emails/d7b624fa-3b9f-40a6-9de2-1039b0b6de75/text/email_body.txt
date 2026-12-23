@@ -1,0 +1,68 @@
+
+________________________________
+From: Prakash <prakash@astraaa.com>
+Date: Saturday, 5 December 2026 at 00:51
+To: Suresh Veeraraghavan <suresh.v@mavens-i.com>; Harikrishnan Ramamoorthy <harikrishnan.r@mavens-i.com>
+Cc: Prakash Dhanapalan <prakash.dhanapalan@mavens-i.com>; Vijay <vijay@astraaa.com>
+Subject: Technical Prequalification – End-to-End AI Document Intelligence
+
+Dear Suresh and Hari,
+
+Before proceeding with our detailed enterprise software requirements and commercial discussions, we would like your team to demonstrate its technical capabilities through a practical assessment.
+
+Please find attached the detailed technical requirements and a sample incoming email containing a complex 254-page financial PDF (since it is more than 25 MB I am sharing with Suresh via WhatsApp)
+
+Your solution must demonstrate the following complete, connected workflow:
+
+  1.  Incoming email and attachment acquisition, preserving the original email conversation, metadata and attachment relationships.
+
+  2.  Virus and malware scanning, secure document admission, and appropriate quarantine or rejection of unsafe files.
+
+  3.  Complete document extraction, including text, tables, images, charts, scanned content, rotated pages, headers and footnotes.
+
+  4.  Intelligent semantic chunking without information loss or distortion of meaning, preserving contextual relationships and table structures.
+
+  5.  Reliable database storage with complete data integrity, original-source traceability and verifiable readback.
+
+  6.  Semantic indexing and accurate information retrieval from the stored data.
+
+  7.  AI-generated answers with correct numerical values, calculations, business context and precise original-source references.
+
+  8.  Independent verification of extraction accuracy, data completeness and answer correctness.
+
+  9.  Failure detection, interruption recovery and safe reprocessing without data loss, duplicate records or silent processing failures.
+
+  10.
+Analyse the Departmental Group's pension financial position for 2024-25 compared with 2023-24. Explain the composition of its net pension assets, including the amounts attributable to UKAR and the Royal Household. Reconcile the underlying assets and obligations, quantify the pension-related income statement credits and other comprehensive income movements, and identify any discrepancies that cannot be satisfactorily explained. Provide precise source citations and supporting calculations
+
+100% accuracy on the independently graded assessment and complete data conservation are mandatory acceptance requirements. No missing pages, fabricated information, incorrect table-cell attribution, unsupported conclusions or silent processing failures will be accepted.
+
+The solution must process the actual PDF attachment from the supplied source email. Substituting another version of the document, hard-coding answers or manually correcting extraction results will not be accepted.
+
+You may use suitable existing open-source frameworks, AI models and engineering tools. We prefer intelligent technology selection and integration over unnecessarily developing everything from scratch.
+
+We expect a working end-to-end demonstration supported by measurable results, reproducible execution and independently verifiable evidence, rather than individual component demonstrations or theoretical explanations.
+
+We will also evaluate the same solution using additional unseen questions, documents and failure scenarios to establish its reliability and general applicability.
+
+Please review the attached requirements and confirm:
+
+  *   Your proposed technical approach and technology stack.
+
+  *   Estimated completion time.
+
+  *   Hardware and infrastructure requirements.
+
+  *   Commercial cost for completing this assessment.
+
+  *   Any anticipated technical limitations and your proposed approach to overcoming them.
+
+The outcome of this assessment will form the basis for proceeding with our broader enterprise software requirements.
+
+
+Regards,
+Prakash
+
+
+
+

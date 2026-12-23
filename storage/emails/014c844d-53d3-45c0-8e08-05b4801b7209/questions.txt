@@ -1,0 +1,11 @@
+1. Could you confirm which scope and comparator we should use?
+2. Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?
+3. From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.
+4. From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.
+5. From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.
+6. Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.
+7. From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.
+8. What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.
+9. Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.
+10. What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?
+11. Analyse the Departmental Group's pension financial position for 2024-25 compared with 2023-24. Explain the composition of its net pension assets, including the amounts attributable to UKAR and the Royal Household. Reconcile the underlying assets and obligations, quantify the pension-related income statement credits and other comprehensive income movements, and identify any discrepancies that cannot be satisfactorily explained. Provide precise source citations and supporting calculations.
